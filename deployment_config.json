@@ -1,0 +1,49 @@
+{
+  "agent_name": "agentcore-strands-demo",
+  "description": "AgentCore Strands Demo - 演示 Strands Agent 框架与 AgentCore 服务集成",
+  "runtime": {
+    "python_version": "3.10",
+    "entry_point": "agent.py",
+    "handler": "invoke"
+  },
+  "environment": {
+    "AWS_REGION": "us-west-2",
+    "MEMORY_ID": "${MEMORY_ID}",
+    "LOG_LEVEL": "INFO"
+  },
+  "resources": {
+    "memory": 2048,
+    "timeout": 900,
+    "ephemeral_storage": 512
+  },
+  "permissions": {
+    "bedrock_models": [
+      "global.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    ],
+    "agentcore_services": [
+      "memory",
+      "gateway",
+      "code-interpreter",
+      "browser"
+    ]
+  },
+  "deployment": {
+    "region": "us-west-2",
+    "auto_scaling": {
+      "min_instances": 0,
+      "max_instances": 10
+    },
+    "vpc_config": {
+      "enabled": false
+    }
+  },
+  "monitoring": {
+    "cloudwatch_logs": {
+      "enabled": true,
+      "retention_days": 7
+    },
+    "metrics": {
+      "enabled": true
+    }
+  }
+}

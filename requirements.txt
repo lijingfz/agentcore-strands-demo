@@ -1,0 +1,26 @@
+# Strands Agent Framework
+strands-agents>=0.1.0
+
+# AWS Bedrock AgentCore SDK
+bedrock-agentcore>=0.1.0
+bedrock-agentcore-starter-toolkit>=0.1.0
+
+# Strands AgentCore Tools
+strands-agents-tools>=0.1.0
+
+# Browser automation
+playwright>=1.40.0
+
+# MCP (Model Context Protocol) for Gateway
+mcp>=0.1.0
+
+# AWS SDK
+boto3>=1.34.0
+botocore>=1.34.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Testing (optional)
+hypothesis>=6.92.0
+pytest>=7.4.0
